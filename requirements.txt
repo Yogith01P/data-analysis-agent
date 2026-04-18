@@ -1,0 +1,14 @@
+streamlit
+langchain-groq
+langgraph
+langchain-core
+duckduckgo-search
+pypdf
+sentence-transformers
+faiss-cpu
+numpy
+pandas
+matplotlib
+seaborn
+plotly
+python-dotenv
